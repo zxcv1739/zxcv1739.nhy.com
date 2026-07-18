@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <title>彩色文字花朵背景</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        body {
+            width: 100vw;
+            height: 100vh;
+            /* 花朵背景 */
+            background-image: url("https://img0.baidu.com/it/u=1262836989,3078032223&fm=253&fmt=auto&app=138&f=JPEG?w=1920&h=1080");
+            background-size: cover;
+            background-position: center;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+        .text {
+            font-size: 60px;
+            font-weight: bold;
+            /* 彩色渐变文字 */
+            background: linear-gradient(90deg, red, orange, yellow, green, cyan, blue, purple);
+            -webkit-background-clip: text;
+            color: transparent;
+            animation: colorRun 3s linear infinite;
+        }
+        @keyframes colorRun {
+            0% {
+                background-position: 0%;
+            }
+            100% {
+                background-position: 200%;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="text">你好呀</div>
+</body>
+</html>
